@@ -13,7 +13,7 @@ I'm a software engineer passionate about building scalable applications and solv
 
 <div align="center" style="font-size: 6px;">
     
-**[twitter.com/festus22328](https://twitter.com/festus22328)** | **[fests-s-portolio.vercel.app](https://fests-s-portolio.vercel.app)**
+**[twitter.com/festus22328](https://twitter.com/festus22328)** | **[festusphillip.vercel.app](https://festusphillip.vercel.app)**
 
 Feel free to explore my repositories and reach out if you'd like to collaborate or discuss opportunities.
 
